@@ -141,7 +141,7 @@
      SHAMIM: ekhane tumar AdBlueMedia locker / Smart Link bosao.
      Example: const LOCKER_LINK = "https://vox.hoprly.com/s?p=o0J6oxR25k1eLnU&s1=app-rewards";
      ============================================================ */
-  const LOCKER_LINK = "YOUR_APP_REWARDS_LINK_HERE";
+  const LOCKER_LINK = "https://vox.hoprly.com/s?p=o0J6oxR25k1eLnU&s1=app-rewards";
 
   function openModal(){ document.getElementById('overlay').classList.add('open'); }
   function closeModal(){ document.getElementById('overlay').classList.remove('open'); }
@@ -149,7 +149,7 @@
     if(e.target === this) closeModal();
   });
   function continueToOffers(){
-    if(!LOCKER_LINK || LOCKER_LINK === "YOUR_APP_REWARDS_LINK_HERE"){
+    if(!LOCKER_LINK){
       alert("Demo mode: AdBlueMedia locker link ekhono bosano hoyni. Link dile CONTINUE button oi link-e niye jabe.");
       return;
     }
